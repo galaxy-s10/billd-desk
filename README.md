@@ -16,7 +16,6 @@ BilldDesk Pro | [BilldDesk 开源版](./README_OpenSource.md)
 <p align="center">
   跨平台远程桌面控制，实现了类似 ToDesk/向日葵等远程软件的功能。
 </p>
-
 ## 实测
 
 - [x] 支持2K + 60 Fps
@@ -47,7 +46,7 @@ BilldDesk Pro | [BilldDesk 开源版](./README_OpenSource.md)
   - [x] 开启/关闭编码硬件加速
   - [x] 开启/关闭解码硬件加速
   - [x] 开启/关闭零拷贝
-  - [x] NVIDIA显卡（H264/H265/AV1），显卡要求十代以上、显卡驱动需要570.0+版本
+  - [x] NVIDIA显卡（H264/H265/AV1），显卡要求GT 720+
   - [x] AMD显卡（H264/H265/AV1）
   - [x] Intel集显（H264/H265/AV1）
   - [x] Apple VideoToolbox（H264）
@@ -59,7 +58,7 @@ BilldDesk Pro | [BilldDesk 开源版](./README_OpenSource.md)
   - [x] 自定义隐私屏图片
   - [x] 自定义隐私屏文字
 - [x] 虚拟屏
-  - [ ] Windows，借助[parsec-vdd](https://github.com/nomi-san/parsec-vdd)
+  - [x] Windows，借助[parsec-vdd](https://github.com/nomi-san/parsec-vdd)
   - [ ] macOS，借助[Crisp](https://github.com/didriksg/Crisp)/[BetterDisplay](https://github.com/waydabber/BetterDisplay)
 - [x] 虚拟声卡
   - [x] Windows，借助[VB-CABLE](https://vb-audio.com/Cable/index.htm)
