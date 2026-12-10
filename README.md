@@ -16,6 +16,7 @@ BilldDesk Pro | [BilldDesk 开源版](./README_OpenSource.md)
 <p align="center">
   跨平台远程桌面控制，实现了类似 ToDesk/向日葵等远程软件的功能。
 </p>
+
 ## 实测
 
 - [x] 支持2K + 60 Fps
@@ -29,6 +30,9 @@ BilldDesk Pro | [BilldDesk 开源版](./README_OpenSource.md)
   - [x] 主控端：Chrome浏览器/BilldDesk客户端
 - [x] 支持1080P + 60 Fps
   - [x] 被控端：系统：Windows 10，显卡：NVIDIA GeForce GTX 1060 6G
+  - [x] 主控端：Chrome浏览器/BilldDesk客户端
+- [x] 支持1080P + 60 Fps
+  - [x] 被控端：系统：Windows 10，显卡：NVIDIA GeForce GT 720
   - [x] 主控端：Chrome浏览器/BilldDesk客户端
 
 ## 功能
