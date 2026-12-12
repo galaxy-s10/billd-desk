@@ -16,24 +16,17 @@ BilldDesk Pro | [BilldDesk 开源版](./README_OpenSource.md)
 <p align="center">
   跨平台远程桌面控制，实现了类似 ToDesk/向日葵等远程软件的功能。
 </p>
-
 ## 实测
 
-- [x] 支持2K + 60 Fps
-  - [x] 被控端：系统：Windows 10，显卡：NVIDIA GeForce RTX 3060 Laptop
-  - [x] 主控端：Chrome浏览器/BilldDesk客户端
-- [x] 支持2K + 120 Fps
-  - [x] 被控端：系统：Windows 11，显卡：NVIDIA GeForce RTX 5070
-  - [x] 主控端：Chrome浏览器/BilldDesk客户端
-- [x] 支持1080P + 60 Fps
-  - [x] 被控端：系统：Windows 10，显卡：NVIDIA GeForce RTX 2070 Laptop
-  - [x] 主控端：Chrome浏览器/BilldDesk客户端
-- [x] 支持1080P + 60 Fps
-  - [x] 被控端：系统：Windows 10，显卡：NVIDIA GeForce GTX 1060 6G
-  - [x] 主控端：Chrome浏览器/BilldDesk客户端
-- [x] 支持1080P + 60 Fps
-  - [x] 被控端：系统：Windows 10，显卡：NVIDIA GeForce GT 720
-  - [x] 主控端：Chrome浏览器/BilldDesk客户端
+| 主控端                       | 被控端                                                 | 表现            |
+| ---------------------------- | ------------------------------------------------------ | --------------- |
+| Chrome浏览器/BilldDesk客户端 | 系统：Windows 11，显卡：NVIDIA GeForce RTX 5070        | 2K+ 60 FPS      |
+| Chrome浏览器/BilldDesk客户端 | 系统：Windows 10，显卡：NVIDIA GeForce RTX 3060 Laptop | 2K+ 60 FPS      |
+| Chrome浏览器/BilldDesk客户端 | 系统：Windows 10，显卡：NVIDIA GeForce RTX 2070 Laptop | 1080P + 60 FPS  |
+| Chrome浏览器/BilldDesk客户端 | 系统：Windows 10，显卡：NVIDIA GeForce GTX 1060 6G     | 1080P + 120 FPS |
+| Chrome浏览器/BilldDesk客户端 | 系统：Windows 10，显卡：NVIDIA GeForce GT 720          | 1080P + 60 FPS  |
+| Chrome浏览器/BilldDesk客户端 | 系统：Windows 10，显卡：AMD Radeon 680M                | 1080P + 60 FPS  |
+| Chrome浏览器/BilldDesk客户端 | 系统：Windows 10，显卡：Intel(R) UHD Graphics          | 1080P + 60 FPS  |
 
 ## 功能
 
@@ -49,12 +42,14 @@ BilldDesk Pro | [BilldDesk 开源版](./README_OpenSource.md)
 - [x] 硬件加速
   - [x] 开启/关闭编码硬件加速
   - [x] 开启/关闭解码硬件加速
-  - [x] 开启/关闭零拷贝
-  - [x] NVIDIA显卡（H264/H265/AV1），显卡要求GT 720+
-  - [x] AMD显卡（H264/H265/AV1）
-  - [x] Intel集显（H264/H265/AV1）
-  - [x] Apple VideoToolbox（H264）
-- [x] 主流编解码协议
+  - [x] NVIDIA显卡
+  - [x] AMD显卡
+  - [x] Intel集显
+  - [x] Apple VideoToolbox
+- [x] 色彩编码格式
+  - [x] 真彩模式（YUV 4:4:4）
+  - [x] 原彩模式（YUV 4:2:0）
+- [x] 视频编码格式
   - [x] H264/H265
   - [x] AV1
   - [x] VP8/VP9
@@ -75,25 +70,24 @@ BilldDesk Pro | [BilldDesk 开源版](./README_OpenSource.md)
 - [x] 屏幕墙
   - [x] 支持Windows/macOS/Android
   - [x] 支持单控
-  - [x] 支持群控
-- [x] 多台设备同时远程一台设备
-- [x] 一台设备同时远程多台设备
-- [x] 多屏操作
-- [x] 连接鉴权
-- [x] 自定义设备码/连接密码
-- [x] 自定义中继服务器
-- [x] 自定义接口（wss、api）
-- [x] 码率/帧率/画质调整
-- [x] 按键映射
-- [x] 剪贴板同步
-- [x] 分辨率同步
+  - [x] 支持批量群控
 - [x] 文件传输
   - [x] 主控->被控
   - [x] 主控<-被控
-- [x] 文字互动
-- [x] 本机被控结束后锁屏
-- [x] 仅允许同账号远程
 - [x] 远程开机（WOL）
+- [x] 多台设备同时远程一台设备
+- [x] 一台设备同时远程多台设备
+- [x] 自定义设备码/连接密码
+- [x] 自定义中继服务器
+- [x] 自定义接口（wss、api）
+- [x] 分辨率/码率/帧率/画质调整
+- [x] 按键映射
+- [x] 剪贴板同步
+- [x] 文字互动
+- [x] 安全设置
+  - [x] 连接鉴权
+  - [x] 仅允许同账号远程
+  - [x] 本机被控结束后锁屏
 - [x] 远程更新客户端版本（Windows）
 - [x] 系统托盘
 - [x] 开机自启（无人值守）
@@ -115,7 +109,6 @@ BilldDesk Pro | [BilldDesk 开源版](./README_OpenSource.md)
   - [x] 关机
   - [x] 注销
   - [x] 锁定
-- [x] 批量群控
 - [x] 设备分组
 - [x] 后台管理
 - [x] 私有化部署
