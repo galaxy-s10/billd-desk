@@ -16,33 +16,27 @@ BilldDesk Pro | [BilldDesk 开源版](./README_OpenSource.md)
 <p align="center">
   跨平台远程桌面控制，实现了类似 ToDesk/向日葵等远程软件的功能。
 </p>
+
 ## 实测
 
-| 主控端                       | 被控端                                                 | 表现            |
-| ---------------------------- | ------------------------------------------------------ | --------------- |
-| Chrome浏览器/BilldDesk客户端 | 系统：Windows 11，显卡：NVIDIA GeForce RTX 5070        | 2K+ 60 FPS      |
-| Chrome浏览器/BilldDesk客户端 | 系统：Windows 10，显卡：NVIDIA GeForce RTX 3060 Laptop | 2K+ 60 FPS      |
-| Chrome浏览器/BilldDesk客户端 | 系统：Windows 10，显卡：NVIDIA GeForce RTX 2070 Laptop | 1080P + 60 FPS  |
-| Chrome浏览器/BilldDesk客户端 | 系统：Windows 10，显卡：NVIDIA GeForce GTX 1060 6G     | 1080P + 120 FPS |
-| Chrome浏览器/BilldDesk客户端 | 系统：Windows 10，显卡：NVIDIA GeForce GT 720          | 1080P + 60 FPS  |
-| Chrome浏览器/BilldDesk客户端 | 系统：Windows 10，显卡：AMD Radeon 680M                | 1080P + 60 FPS  |
-| Chrome浏览器/BilldDesk客户端 | 系统：Windows 10，显卡：Intel(R) UHD Graphics          | 1080P + 60 FPS  |
+| 主控端                       | 被控端                               | 效果            |
+| ---------------------------- | ------------------------------------ | --------------- |
+| Chrome浏览器/BilldDesk客户端 | 显卡：NVIDIA GeForce RTX 5070        | 2K+ 60 FPS      |
+| Chrome浏览器/BilldDesk客户端 | 显卡：NVIDIA GeForce RTX 3060 Laptop | 2K+ 60 FPS      |
+| Chrome浏览器/BilldDesk客户端 | 显卡：NVIDIA GeForce RTX 2070 Laptop | 1080P + 60 FPS  |
+| Chrome浏览器/BilldDesk客户端 | 显卡：NVIDIA GeForce GTX 1060 6G     | 1080P + 120 FPS |
+| Chrome浏览器/BilldDesk客户端 | 显卡：NVIDIA GeForce GT 720          | 1080P + 60 FPS  |
+| Chrome浏览器/BilldDesk客户端 | 显卡：AMD Radeon 680M                | 1080P + 60 FPS  |
+| Chrome浏览器/BilldDesk客户端 | 显卡：Intel(R) UHD Graphics          | 1080P + 60 FPS  |
 
 ## 功能
 
-- [x] `web网页` 控制 `电脑端`
-- [x] `web网页` 控制 `安卓端`
-- [x] `web网页` 控制 `web网页`（仅观看）
-- [x] `电脑端` 控制 `电脑端`
-- [x] `电脑端` 控制 `安卓端`
-- [x] `电脑端` 控制 `web网页`（仅观看）
-- [x] `安卓端` 控制 `电脑端`
-- [x] `安卓端` 控制 `安卓端`
-- [x] `安卓端` 控制 `web网页`（仅观看）
+- [x] 跨平台支持：Windows、macOS、Android、Web
 - [x] 硬件加速
   - [x] 开启/关闭编码硬件加速
   - [x] 开启/关闭解码硬件加速
-  - [x] NVIDIA显卡
+  - [x] 零拷贝
+  - [x] NVIDIA显卡，显卡：实测GT720起；驱动：378.66+
   - [x] AMD显卡
   - [x] Intel集显
   - [x] Apple VideoToolbox
