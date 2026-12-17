@@ -15,6 +15,7 @@ import {
 
 import { IPC_EVENT } from '../src/event';
 import { WINDOW_ID_ENUM } from '../src/pure-constant';
+import { handleUrlQuery } from '../src/pure-utils';
 
 import type { nutjsTs } from './types';
 import type { IIpcRendererData } from '../src/pure-interface';
@@ -153,18 +154,6 @@ function winWebContentsSend(data: IIpcRendererData) {
   const win = windowMap.get(data.windowId);
   if (win && !win?.isDestroyed()) {
     win.webContents.send(data.channel, data);
-  }
-}
-
-function handleUrlQuery(obj: Record<string, string>) {
-  let res = '';
-  Object.keys(obj).forEach((item) => {
-    res += `${item}=${obj[item]}&`;
-  });
-  if (res.length > 0) {
-    return `?${res.slice(0, -1)}`;
-  } else {
-    return res;
   }
 }
 
