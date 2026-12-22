@@ -43,6 +43,9 @@ BilldDesk Pro | [BilldDesk 开源版](./README_OpenSource.md)
 - [x] 色彩编码格式
   - [x] 真彩模式（YUV 4:4:4）
   - [x] 原彩模式（YUV 4:2:0）
+- [x] 色彩深度
+  - [x] 8bit
+  - [x] 10bit
 - [x] 视频编码格式
   - [x] H264/H265
   - [x] AV1
